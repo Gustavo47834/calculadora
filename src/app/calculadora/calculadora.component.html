@@ -1,0 +1,30 @@
+<section class="calc">
+  <h1>Calculadora</h1>
+
+  <div class="display" aria-live="polite">{{ pantalla }}</div>
+  <p class="error" *ngIf="error">{{ error }}</p>
+
+  <div class="teclado">
+    <button type="button" class="btn limpiar" (click)="limpiar()">C</button>
+    <button type="button" class="btn op" (click)="seleccionarOperador('÷')">÷</button>
+    <button type="button" class="btn op" (click)="seleccionarOperador('×')">×</button>
+    <button type="button" class="btn op" (click)="seleccionarOperador('-')">−</button>
+
+    <button type="button" class="btn" (click)="agregarDigito('7')">7</button>
+    <button type="button" class="btn" (click)="agregarDigito('8')">8</button>
+    <button type="button" class="btn" (click)="agregarDigito('9')">9</button>
+    <button type="button" class="btn op" (click)="seleccionarOperador('+')">+</button>
+
+    <button type="button" class="btn" (click)="agregarDigito('4')">4</button>
+    <button type="button" class="btn" (click)="agregarDigito('5')">5</button>
+    <button type="button" class="btn" (click)="agregarDigito('6')">6</button>
+    <button type="button" class="btn igual" (click)="calcularResultado()">=</button>
+
+    <button type="button" class="btn" (click)="agregarDigito('1')">1</button>
+    <button type="button" class="btn" (click)="agregarDigito('2')">2</button>
+    <button type="button" class="btn" (click)="agregarDigito('3')">3</button>
+    <button type="button" class="btn" (click)="agregarDigito('.')">.</button>
+
+    <button type="button" class="btn cero" (click)="agregarDigito('0')">0</button>
+  </div>
+</section>
